@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("tp gestion notes")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+07913feb81b829169b1698096fa5b298be931e65")]
 [assembly: System.Reflection.AssemblyProductAttribute("tp gestion notes")]
 [assembly: System.Reflection.AssemblyTitleAttribute("tp gestion notes")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
